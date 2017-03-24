@@ -1,10 +1,10 @@
 Welcome to the JSWrapping wiki!
 
-JSWrapping is a prototype Chrome extension which can be used to disable some JavaScript functionalities and make safer login and registration.
+JSWrapping is a Chrome extension prototype which can be used to disable some JavaScript functionalities and make safer login and registration. It is possible to evaluate the page attempts to execute disable features.
 The actual implementation consists in:
 1. User interface, when disabled does not permits to the page's scripts to execute  window.alert, window.prompt, window.confirm, window.open and to change the page url without user's confirmation.
 2. Cookie read, enable or disable the reading access to document.cookie.
-3. Cookie write, enable or disable the modificaton of document.cookie.
+3. Cookie write, enable or disable the modification of document.cookie.
 4. Local Storage, enabled or disabled.
 5. Session Storage, enabled or disabled.
 6. External Communication *.
