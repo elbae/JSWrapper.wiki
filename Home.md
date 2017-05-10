@@ -1,4 +1,4 @@
-Welcome to the JSWrapping wiki!
+Welcome to the JSWrapper wiki!
 
 JSWrapping is a Chrome extension prototype which can be used to disable some JavaScript functionalities and make safer login and registration. It is possible to evaluate the page attempts to execute disable features.
 The actual implementation consists in:
